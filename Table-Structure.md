@@ -1,1 +1,1 @@
-SkyEye effectively has two kinds of tables - tables for the RDA, and tables for the GDW.
+SkyEye effectively has two kinds of tables - tables for the RDA, and tables for the[[GDW|Geographic Data Warehouse]].
