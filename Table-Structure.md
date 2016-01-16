@@ -1,9 +1,7 @@
 SkyEye effectively has two kinds of tables - tables for the [[RDA|Recon Data Analyzer]], and tables for the [[GDW|Geographic Data Warehouse]].
 
 # RDA Tables
-* Events
-  * Event type
-  * Event parameters
+* [[Events|Table Structure.RDA.Event]]
 
 # GDW Tables
 * [[Government Type (Dimension)|Table Structure.GDW.Government Type]]
