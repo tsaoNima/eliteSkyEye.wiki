@@ -3,6 +3,8 @@ SkyEye effectively has two kinds of tables - tables for the [[RDA|Recon Data Ana
 # RDA Tables
 * [[Events|Table Structure.RDA.Event]]
 * [[Player Info|Table Structure.RDA.Player Info]]
+* [[Player Alias Types|Table Structure.RDA.Player Alias Types]]
+* [[Player Aliases|Table Structure.RDA.Player Aliases]]
 
 # GDW Tables
 * [[Government Type (Dimension)|Table Structure.GDW.Government Type]]
