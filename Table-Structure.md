@@ -1,0 +1,1 @@
+SkyEye effectively has two kinds of tables - tables for the RDA, and tables for the GDW.
