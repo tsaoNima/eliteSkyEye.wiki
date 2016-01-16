@@ -1,6 +1,6 @@
 # User-Side
 * Specify changes you need to make (system owner changed, faction % changed...)
-  * ? What changes will we support? See [[Required Features.User Submissions|Required Features.User Submissions]].
+  * ? What changes will we support? See [[Required Features: User Submissions|Required Features]].
 * POST to server via API.
   * ? What does this API look like?
 
