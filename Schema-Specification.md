@@ -8,7 +8,7 @@ schemas.json describes the table schemas for the [[GDW|Geographic Data Warehouse
   * A dictionary of schema entries. Each schema entry consists of an array of column entries, and each column entry is a tuple consisting of the following:
     * Column name
     * Column type
-    * Column max character length (0 if there is no limit)
     * An array containing the columns modifiers. If the modifier takes a parameter (such as REFERENCES), it is itself an array starting with the modifier and followed by whatever parameters it contains.
+    * Column max character length (0 if there is no limit). _This is optional_; if it is omitted, assume the value is 0.
 * RDA schemas
   * A dictionary of schema entries, as with the GDW schemas dictionary.
