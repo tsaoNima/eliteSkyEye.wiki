@@ -9,7 +9,6 @@ Dimension table; stores artificial structures, such as orbital or planetary stat
 * Distance from celestial (float)
 * Celestial relationship (foreign key). This defines if the structure orbits or is physically based on the given celestial.
   * _Constraint:_ a structure can't be physically based on a star! [Give own article.]
-* Economy (foreign key). Low priority.
 * Has service: refuel (bool)? Optional.
 * Has service: reload (bool)? Optional.
 * Has service: shipyard (bool)? Optional.
