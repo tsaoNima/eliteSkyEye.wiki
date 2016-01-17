@@ -1,4 +1,4 @@
-SkyEye effectively has two kinds of tables - tables for the [[RDA|Recon Data Analyzer]], and tables for the [[GDW|Geographic Data Warehouse]].
+SkyEye effectively has two kinds of tables - tables for the [[RDA|Recon Data Analyzer]], and tables for the [[GDW|Geographic Data Warehouse]]. The table schemas are serialized via the JSON-based [[Schema Specification|Schema Specification]].
 
 # RDA Tables
 * [[Events|Table Structure.RDA.Event]]
